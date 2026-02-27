@@ -1,0 +1,57 @@
+[
+  {
+    "id": 151,
+    "name": "Orly Nail Lacquer",
+    "brand": "orly",
+    "product_type": "nail_polish",
+    "price": 8,
+    "rating": "N/A",
+    "link": "https://well.ca/products/orly-nail-lacquer_61017.html",
+    "quantity": 1,
+    "image_link": "https://d3t32hsnjxo7q6.cloudfront.net/i/65bd0249fe43da8261d6f0b5f78b1826_ra,w158,h184_pa,w158,h184.jpeg"
+  },
+  {
+    "id": 313,
+    "name": "CoverGirl Trunaked Eyeshadow Palettes in Roses",
+    "brand": "covergirl",
+    "product_type": "eyeshadow",
+    "price": 12.99,
+    "rating": 5,
+    "link": "https://well.ca/products/covergirl-trunaked-eyeshadow_112732.html",
+    "quantity": 1,
+    "image_link": "https://d3t32hsnjxo7q6.cloudfront.net/i/e8be715d17f0bcc25ffe81f4286ffac0_ra,w158,h184_pa,w158,h184.png"
+  },
+  {
+    "id": 275,
+    "name": "Pure Anada Pressed Mineral Eye Color Pan",
+    "brand": "pure anada",
+    "product_type": "eyeshadow",
+    "price": 8,
+    "rating": 4.5,
+    "link": "https://well.ca/products/pure-anada-pressed-mineral-eye-color_83502.html",
+    "quantity": 1,
+    "image_link": "https://d3t32hsnjxo7q6.cloudfront.net/i/9b489f80495f5d059d0f49ef38c36664_ra,w158,h184_pa,w158,h184.jpeg"
+  },
+  {
+    "id": 447,
+    "name": "L'Oreal Paris True Match",
+    "brand": "l'oreal",
+    "product_type": "blush",
+    "price": 16.49,
+    "rating": 4.8,
+    "link": "https://well.ca/products/loreal-paris-true-match_4395.html",
+    "quantity": 1,
+    "image_link": "https://d3t32hsnjxo7q6.cloudfront.net/i/e4e4827631b874f898d41a90ab3de5a6_ra,w158,h184_pa,w158,h184.jpeg"
+  },
+  {
+    "id": 400,
+    "name": "L'Oreal Paris Colour Riche Lip Liner",
+    "brand": "l'oreal",
+    "product_type": "lip_liner",
+    "price": 11.29,
+    "rating": "N/A",
+    "link": "https://well.ca/products/loreal-paris-colour-riche-lip-liner_50854.html",
+    "quantity": 1,
+    "image_link": "https://d3t32hsnjxo7q6.cloudfront.net/i/0d3cb34004a3290519b914ceaa0d67c8_ra,w158,h184_pa,w158,h184.jpeg"
+  }
+]

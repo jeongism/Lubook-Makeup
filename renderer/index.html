@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Makeup Recommendation</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/187/187529.png" />
+</head>
+<body>
+  <h1>💄 Lubook Makeup</h1>
+  <h3>Makeup budgetting made easier!</h3>
+
+  <!-- Filters -->
+  <label for="brandSelect">Brand:</label>
+  <select id="brandSelect">
+    <option value="">All</option>
+    <option value="anna sui">Anna sui</option>
+    <option value="clinique">Clinique</option>
+    <option value="dior">Dior</option>
+    <option value="e.l.f">e.l.f</option>
+    <option value="iman">Iman</option>
+    <option value="l'oreal">L'Oréal</option>
+    <option value="marcelle">Marcelle</option>
+    <option value="maybelline">Maybelline</option>
+    <option value="nyx">NYX</option>
+    <option value="revlon">Revlon</option>
+    </select>
+
+  <label for="typeSelect">Product Type:</label>
+  <select id="typeSelect">
+    <option value="">All</option>
+    <option value="foundation">Foundation</option>
+    <option value="concealer">Concealer</option>
+    <option value="blush">Blush</option>
+    <option value="bronzer">Bronzer</option>
+    <option value="eyebrow">Eyebrow</option>
+    <option value="eyeshadow">Eyeshadow</option>
+    <option value="eyeliner">Eyeliner</option>
+    <option value="mascara">Mascara</option>
+    <option value="lipstick">Lipstick</option>
+    <option value="nail_polish">Nail Polish</option>
+  </select>
+
+  <label for="budgetInput">Max Budget (RM):</label>
+  <input type="number" id="budgetInput" placeholder="Enter max price" />
+
+  <button id="searchBtn">🔍 Search</button>
+
+  <!-- Results -->
+  <div id="result" class="result"></div>
+  <div id="pagination" style="text-align:center; margin-top:20px;">
+    <button id="prevBtn">Previous</button>
+    <span id="pageInfo"></span>
+    <button id="nextBtn">Next</button>
+  </div>
+
+  <button id="cartBtn">🛒 View Total</button>
+
+  <script src="index.js"></script>
+
+  <!-- Image Modal -->
+  <div id="imageModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg">
+    <div id="caption"></div>
+  </div>
+</body>
+</html>
